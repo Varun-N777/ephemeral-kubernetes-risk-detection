@@ -1,0 +1,47 @@
+[
+  {
+    "log_id": "1e93cc17-1903-40c0-bd57-46486fed0e9f",
+    "timestamp": "2026-06-21T04:08:46.434474",
+    "principal": "service-account-51",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 97.51.149.254 for service-account-51."
+  },
+  {
+    "log_id": "7006dcec-6792-471e-8c4f-83dda41d6473",
+    "timestamp": "2026-06-21T04:13:14.167127",
+    "principal": "service-account-51",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 74.239.178.158 for service-account-51."
+  },
+  {
+    "log_id": "ec86ac13-ae42-42a1-87b7-32d7e5b518db",
+    "timestamp": "2026-06-21T04:14:30.727432",
+    "principal": "service-account-51",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 47.75.60.19 for service-account-51."
+  },
+  {
+    "log_id": "afd47b84-6707-439d-aa25-3b0b129f041a",
+    "timestamp": "2026-06-21T04:20:57.300584",
+    "principal": "service-account-51",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 57.234.239.188 for service-account-51."
+  },
+  {
+    "log_id": "726f1980-2b89-427c-8a8f-7c5523a0cfab",
+    "timestamp": "2026-06-21T04:26:18.063854",
+    "principal": "service-account-51",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 70.191.193.235 for service-account-51."
+  }
+]

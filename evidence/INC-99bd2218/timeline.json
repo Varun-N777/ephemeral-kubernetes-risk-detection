@@ -1,0 +1,12 @@
+[
+  {
+    "log_id": "6261c2c5-bcfd-4d4b-8764-637efb2ee294",
+    "timestamp": "2026-06-21T04:40:25.584933",
+    "principal": "service-account-71",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 21.174.205.104 for service-account-71.",
+    "scenario_id": NaN
+  }
+]

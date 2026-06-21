@@ -1,0 +1,12 @@
+[
+  {
+    "log_id": "e6e23f94-8627-4cfc-9165-e1cd525dd85e",
+    "timestamp": "2026-06-21T03:57:51.943978",
+    "principal": "service-account-72",
+    "namespace_account": "namespace-40",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-4582 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  }
+]

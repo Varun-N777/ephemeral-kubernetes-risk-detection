@@ -1,0 +1,20 @@
+[
+  {
+    "log_id": "50703abf-264e-496e-a411-1c1378f29a7b",
+    "timestamp": "2026-06-21T05:21:54.667999",
+    "principal": "service-account-25",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 131.131.100.188 for service-account-25."
+  },
+  {
+    "log_id": "659fb4df-73af-4eaf-a618-2ecd15c3be90",
+    "timestamp": "2026-06-21T05:00:38.009524",
+    "principal": "service-account-25",
+    "namespace_account": "namespace-68",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-667 created during an anomalous burst of activity."
+  }
+]

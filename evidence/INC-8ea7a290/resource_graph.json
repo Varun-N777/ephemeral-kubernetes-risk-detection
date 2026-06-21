@@ -1,0 +1,12 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "principal",
+      "id": "service-account-83"
+    }
+  ],
+  "links": []
+}

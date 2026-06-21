@@ -1,0 +1,29 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "principal",
+      "id": "service-account-97"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-7"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-56"
+    }
+  ],
+  "links": [
+    {
+      "source": "service-account-97",
+      "target": "service-account-7"
+    },
+    {
+      "source": "service-account-97",
+      "target": "namespace-56"
+    }
+  ]
+}

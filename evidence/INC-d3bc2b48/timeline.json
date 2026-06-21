@@ -1,0 +1,56 @@
+[
+  {
+    "log_id": "e4e7456e-ec7e-435b-afa7-81bf2710879f",
+    "timestamp": "2026-06-21T04:08:21.686805",
+    "principal": "service-account-44",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 176.219.130.124 for service-account-44."
+  },
+  {
+    "log_id": "05ba251a-9f92-497f-8571-ba82ede5ff2a",
+    "timestamp": "2026-06-21T04:10:32.306710",
+    "principal": "service-account-44",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 204.152.112.158 for service-account-44."
+  },
+  {
+    "log_id": "1b05e062-3398-43f5-8b2f-871cba12b375",
+    "timestamp": "2026-06-21T04:12:26.870248",
+    "principal": "service-account-44",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 246.34.209.234 for service-account-44."
+  },
+  {
+    "log_id": "5acbce17-d91a-4d96-87a2-db87d71432ae",
+    "timestamp": "2026-06-21T04:20:52.149787",
+    "principal": "service-account-44",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 51.92.61.130 for service-account-44."
+  },
+  {
+    "log_id": "953cff8a-8ce0-4e4f-8eb3-72054fe53931",
+    "timestamp": "2026-06-21T04:24:35.023047",
+    "principal": "service-account-44",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 133.62.188.146 for service-account-44."
+  },
+  {
+    "log_id": "5cae3d36-9390-49d1-89ca-58b5802b524f",
+    "timestamp": "2026-06-21T04:28:25.653836",
+    "principal": "service-account-44",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 203.124.117.8 for service-account-44."
+  }
+]

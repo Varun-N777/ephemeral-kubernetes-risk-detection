@@ -1,0 +1,141 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "principal",
+      "id": "service-account-63"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-69"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-55"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-59"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-17"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-88"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-19"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-7"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-3"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-20"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-13"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-11"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-55"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-22"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-62"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-76"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-74"
+    }
+  ],
+  "links": [
+    {
+      "source": "service-account-63",
+      "target": "service-account-69"
+    },
+    {
+      "source": "service-account-63",
+      "target": "service-account-55"
+    },
+    {
+      "source": "service-account-63",
+      "target": "service-account-59"
+    },
+    {
+      "source": "service-account-63",
+      "target": "service-account-17"
+    },
+    {
+      "source": "service-account-63",
+      "target": "service-account-88"
+    },
+    {
+      "source": "service-account-63",
+      "target": "service-account-19"
+    },
+    {
+      "source": "service-account-63",
+      "target": "service-account-7"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-3"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-20"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-13"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-11"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-55"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-22"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-62"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-76"
+    },
+    {
+      "source": "service-account-63",
+      "target": "namespace-74"
+    }
+  ]
+}

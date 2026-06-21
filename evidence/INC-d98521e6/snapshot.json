@@ -1,0 +1,19 @@
+{
+  "incident_id": "INC-d98521e6",
+  "status": "OPEN",
+  "severity": "CRITICAL",
+  "risk_score": 100.0,
+  "created_at": "2026-06-21T04:01:43.176190",
+  "updated_at": "2026-06-21T04:16:10.416085",
+  "principals": [
+    "service-account-92"
+  ],
+  "namespaces": [
+    "namespace-14"
+  ],
+  "signal_types": [
+    "AnomalousIdentitySession",
+    "PrivilegedPodNoController"
+  ],
+  "ttl": 0
+}

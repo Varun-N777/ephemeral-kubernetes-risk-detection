@@ -1,0 +1,137 @@
+[
+  {
+    "log_id": "ac02c17a-e543-4678-a54f-6e3b788a68b4",
+    "timestamp": "2026-06-21T03:58:59.270323",
+    "principal": "service-account-49",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 107.165.151.254 for service-account-49."
+  },
+  {
+    "log_id": "de056b90-d9b6-4308-ba23-869df20e1f76",
+    "timestamp": "2026-06-21T03:59:26.404251",
+    "principal": "service-account-49",
+    "namespace_account": "namespace-90",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-2634 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "e34f53e5-d424-4d57-9eef-0f1be8189067",
+    "timestamp": "2026-06-21T04:20:59.284271",
+    "principal": "service-account-87",
+    "namespace_account": "namespace-90",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-592 created without a managing controller."
+  },
+  {
+    "log_id": "b972e037-0ecf-49d2-8ce6-3905cfeca7a0",
+    "timestamp": "2026-06-21T04:21:47.353958",
+    "principal": "service-account-49",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 89.196.18.58 for service-account-49."
+  },
+  {
+    "log_id": "ec8d2737-2089-41d0-8c20-89de6e7c15a3",
+    "timestamp": "2026-06-21T04:23:54.464273",
+    "principal": "service-account-49",
+    "namespace_account": "namespace-10",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-737 created without a managing controller."
+  },
+  {
+    "log_id": "53fdd097-7f0c-40cd-a0bd-d96a8cd9b47a",
+    "timestamp": "2026-06-21T04:24:10.973060",
+    "principal": "service-account-49",
+    "namespace_account": "namespace-19",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-127 created without a managing controller."
+  },
+  {
+    "log_id": "e90562ce-c03c-488c-ba58-8446c347d104",
+    "timestamp": "2026-06-21T04:24:36.975708",
+    "principal": "service-account-49",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 162.165.51.224 for service-account-49."
+  },
+  {
+    "log_id": "32fe7932-12db-4ccc-8470-d684e923f742",
+    "timestamp": "2026-06-21T04:26:30.697555",
+    "principal": "service-account-87",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 150.47.128.146 for service-account-87."
+  },
+  {
+    "log_id": "7205e6d8-429f-4493-b0b9-48438a4c3f75",
+    "timestamp": "2026-06-21T04:01:15.947702",
+    "principal": "service-account-92",
+    "namespace_account": "namespace-19",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-1571 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "2b9ff146-852d-4f46-9a7c-697807fa4bbc",
+    "timestamp": "2026-06-21T04:15:59.749842",
+    "principal": "service-account-49",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 89.255.197.35 for service-account-49."
+  },
+  {
+    "log_id": "351eafd3-0c66-4fdd-9b5c-91bd5abfa446",
+    "timestamp": "2026-06-21T04:09:10.249869",
+    "principal": "service-account-87",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 227.184.192.127 for service-account-87."
+  },
+  {
+    "log_id": "0d71ef0c-0e6d-4306-8714-95e2cb001152",
+    "timestamp": "2026-06-21T04:05:03.374198",
+    "principal": "service-account-92",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 66.90.19.1 for service-account-92."
+  },
+  {
+    "log_id": "a13ebc2c-e9f2-4812-a932-a54307a10908",
+    "timestamp": "2026-06-21T04:30:57.620465",
+    "principal": "service-account-92",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 216.39.157.232 for service-account-92."
+  },
+  {
+    "log_id": "c94c5a8e-2dae-4df8-b94f-b50233361032",
+    "timestamp": "2026-06-21T04:12:12.488210",
+    "principal": "service-account-49",
+    "namespace_account": "namespace-33",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-2499 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "9259b0af-03f7-47e7-901e-dc40aab0fb73",
+    "timestamp": "2026-06-21T04:14:39.376126",
+    "principal": "service-account-43",
+    "namespace_account": "namespace-33",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-116 created during an anomalous burst of activity."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "log_id": "dea41851-58d8-42e2-8926-aff8cde11e0d",
+    "timestamp": "2026-06-21T04:46:25.218717",
+    "principal": "service-account-71",
+    "namespace_account": "namespace-31",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-418 created during an anomalous burst of activity."
+  }
+]

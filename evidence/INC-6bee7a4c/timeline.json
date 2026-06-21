@@ -1,0 +1,56 @@
+[
+  {
+    "log_id": "f7bbb2fb-a684-42af-81c9-4ba558400053",
+    "timestamp": "2026-06-21T04:03:15.808419",
+    "principal": "service-account-60",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 69.99.171.30 for service-account-60."
+  },
+  {
+    "log_id": "cf2a398c-9428-4cc6-8849-02d97ee8d0f1",
+    "timestamp": "2026-06-21T04:14:01.200958",
+    "principal": "service-account-60",
+    "namespace_account": "namespace-91",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-407 created without a managing controller."
+  },
+  {
+    "log_id": "b831c24d-b71c-4256-a9bd-c252576b3a0c",
+    "timestamp": "2026-06-21T04:14:41.690878",
+    "principal": "service-account-60",
+    "namespace_account": "namespace-10",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-347 created without a managing controller."
+  },
+  {
+    "log_id": "7c108147-adb4-4b0b-807c-6fecde318494",
+    "timestamp": "2026-06-21T04:16:47.080707",
+    "principal": "service-account-60",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 142.38.233.253 for service-account-60."
+  },
+  {
+    "log_id": "e25ce10b-fe7f-4a46-a523-c8462a7dd8f7",
+    "timestamp": "2026-06-21T04:18:53.017841",
+    "principal": "service-account-60",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 88.104.199.128 for service-account-60."
+  },
+  {
+    "log_id": "33367d46-a4bb-4e15-9fb5-058459dc58b6",
+    "timestamp": "2026-06-21T04:24:01.573141",
+    "principal": "service-account-60",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 137.184.255.218 for service-account-60."
+  }
+]

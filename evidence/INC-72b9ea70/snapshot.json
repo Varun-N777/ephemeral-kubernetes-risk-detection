@@ -1,0 +1,19 @@
+{
+  "incident_id": "INC-72b9ea70",
+  "status": "OPEN",
+  "severity": "CRITICAL",
+  "risk_score": 96.8,
+  "created_at": "2026-06-21T04:15:38.801461",
+  "updated_at": "2026-06-21T04:15:38.801461",
+  "principals": [
+    "service-account-21"
+  ],
+  "namespaces": [
+    "namespace-30"
+  ],
+  "signal_types": [
+    "AnomalousBurst",
+    "AnomalousIdentitySession"
+  ],
+  "ttl": 0
+}

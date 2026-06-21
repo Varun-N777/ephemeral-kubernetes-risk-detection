@@ -1,0 +1,65 @@
+[
+  {
+    "log_id": "83003454-449e-42eb-86d7-663a903cbc5f",
+    "timestamp": "2026-06-21T03:59:18.263609",
+    "principal": "service-account-97",
+    "namespace_account": "namespace-72",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-826 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "2ac8a009-566f-4ad6-b407-d23b5c8b8839",
+    "timestamp": "2026-06-21T04:20:58.821560",
+    "principal": "service-account-9",
+    "namespace_account": "namespace-72",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-541 created without a managing controller."
+  },
+  {
+    "log_id": "8b14856b-c792-4d29-b311-de5b52be79c9",
+    "timestamp": "2026-06-21T04:22:24.826921",
+    "principal": "service-account-68",
+    "namespace_account": "namespace-72",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-919 created without a managing controller."
+  },
+  {
+    "log_id": "4067a989-696b-4431-8d0f-dacf57d69ad6",
+    "timestamp": "2026-06-21T04:26:05.110954",
+    "principal": "service-account-68",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 207.111.190.144 for service-account-68."
+  },
+  {
+    "log_id": "5d51c38f-5c2f-4de0-a9ba-0016afa14b13",
+    "timestamp": "2026-06-21T04:10:16.829875",
+    "principal": "service-account-68",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 57.216.68.132 for service-account-68."
+  },
+  {
+    "log_id": "e13868ec-5f11-4719-aa29-f5010ae9c1b7",
+    "timestamp": "2026-06-21T04:09:04.491709",
+    "principal": "service-account-9",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 218.89.78.3 for service-account-9."
+  },
+  {
+    "log_id": "9760e77b-b77f-4887-bc98-a6379ab8cefa",
+    "timestamp": "2026-06-21T04:15:57.431776",
+    "principal": "service-account-9",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 138.169.149.70 for service-account-9."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "incident_id": "INC-bae82c22",
+  "status": "OPEN",
+  "severity": "HIGH",
+  "risk_score": 84.0,
+  "created_at": "2026-06-21T04:01:10.373089",
+  "updated_at": "2026-06-21T04:01:10.373089",
+  "principals": [
+    "service-account-96"
+  ],
+  "namespaces": [
+    "namespace-58"
+  ],
+  "signal_types": [
+    "AnomalousBurst"
+  ],
+  "ttl": 0
+}

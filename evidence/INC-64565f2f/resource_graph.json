@@ -1,0 +1,93 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "principal",
+      "id": "service-account-37"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-64"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-56"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-51"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-53"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-2"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-81"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-95"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-32"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-72"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-6"
+    }
+  ],
+  "links": [
+    {
+      "source": "service-account-37",
+      "target": "service-account-64"
+    },
+    {
+      "source": "service-account-37",
+      "target": "service-account-56"
+    },
+    {
+      "source": "service-account-37",
+      "target": "service-account-51"
+    },
+    {
+      "source": "service-account-37",
+      "target": "service-account-53"
+    },
+    {
+      "source": "service-account-37",
+      "target": "namespace-2"
+    },
+    {
+      "source": "service-account-37",
+      "target": "namespace-81"
+    },
+    {
+      "source": "service-account-37",
+      "target": "namespace-95"
+    },
+    {
+      "source": "service-account-37",
+      "target": "namespace-32"
+    },
+    {
+      "source": "service-account-37",
+      "target": "namespace-72"
+    },
+    {
+      "source": "service-account-37",
+      "target": "namespace-6"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "log_id": "eaadeebb-a1fe-40dd-bbf2-fa3ee041b2c2",
+    "timestamp": "2026-06-21T04:01:43.176190",
+    "principal": "service-account-92",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 15.75.250.136 for service-account-92."
+  },
+  {
+    "log_id": "249cadf8-ed2b-42e9-beca-d10ecf42364f",
+    "timestamp": "2026-06-21T04:03:43.123390",
+    "principal": "service-account-92",
+    "namespace_account": "namespace-14",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-100 created without a managing controller."
+  },
+  {
+    "log_id": "24e2701c-d62b-42e2-a957-b888076d4f0d",
+    "timestamp": "2026-06-21T04:07:18.010920",
+    "principal": "service-account-92",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 98.137.106.29 for service-account-92."
+  },
+  {
+    "log_id": "7fd966ce-cbb4-4bc5-b8f5-e7fb13d9ca74",
+    "timestamp": "2026-06-21T04:16:10.416085",
+    "principal": "service-account-92",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 60.87.4.102 for service-account-92."
+  }
+]

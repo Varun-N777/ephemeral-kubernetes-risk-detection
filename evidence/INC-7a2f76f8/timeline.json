@@ -1,0 +1,29 @@
+[
+  {
+    "log_id": "8ffe241b-1ab2-44b9-a5d4-cfc8457019ad",
+    "timestamp": "2026-06-21T05:05:59.029519",
+    "principal": "service-account-55",
+    "namespace_account": "namespace-81",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-3234 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "44d3bc5d-619b-44b5-b3d2-b657ccf8b87d",
+    "timestamp": "2026-06-21T04:46:12.226944",
+    "principal": "service-account-55",
+    "namespace_account": "namespace-87",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-5711 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "c95af33b-d6f8-4d82-ba97-747344f33f29",
+    "timestamp": "2026-06-21T04:50:05.548523",
+    "principal": "service-account-59",
+    "namespace_account": "namespace-81",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-744 created during an anomalous burst of activity."
+  }
+]

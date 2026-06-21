@@ -1,0 +1,56 @@
+[
+  {
+    "log_id": "52e5e43b-63c5-4b89-9956-7dda340a57fc",
+    "timestamp": "2026-06-21T05:15:54.888170",
+    "principal": "service-account-16",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 192.34.58.209 for service-account-16."
+  },
+  {
+    "log_id": "bf38ce4f-ae8f-4ab6-a43a-f09af59186b1",
+    "timestamp": "2026-06-21T04:59:52.866254",
+    "principal": "service-account-16",
+    "namespace_account": "namespace-58",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-4675 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "9427046c-96f8-4e5b-86b5-ba6d97b82b72",
+    "timestamp": "2026-06-21T05:02:04.568928",
+    "principal": "service-account-16",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 3.184.27.98 for service-account-16."
+  },
+  {
+    "log_id": "a3389426-fe99-448d-95cb-2176193d9e21",
+    "timestamp": "2026-06-21T04:59:23.366583",
+    "principal": "service-account-45",
+    "namespace_account": "namespace-58",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-3507 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "bc31652d-4422-4356-a27c-1a24483ed87e",
+    "timestamp": "2026-06-21T05:01:41.576475",
+    "principal": "service-account-16",
+    "namespace_account": "namespace-15",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-5297 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "3c374adc-1793-4de0-b322-3507f2c9a982",
+    "timestamp": "2026-06-21T05:31:16.013359",
+    "principal": "service-account-16",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 40.235.157.186 for service-account-16."
+  }
+]

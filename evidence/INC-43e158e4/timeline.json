@@ -1,0 +1,282 @@
+[
+  {
+    "log_id": "4504a149-46c5-4b08-b642-a52f9839fb1e",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 185.15.2.2 for service-account-744.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "65dda5e4-ba78-42bf-b2e8-8fbd0c640cc2",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod privileged-shell-pod created without a managing controller.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "b486e5a2-08a5-4d73-917c-6c8883d584cc",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-2776 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "f089f8d8-3e29-4c5b-addf-0af18b25ba4d",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-2480 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "085012cb-f864-44d2-a7ec-438b5ac22c54",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-2411 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "13a15c9b-5977-4683-aa05-c622aa252a3d",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-4383 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "4f75834c-1efe-4823-bc62-68231ac09cbf",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-8458 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "32ccbe30-2b6a-46d1-9e1e-d58d297e862f",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-8708 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "534327ae-1055-43a4-bfdd-9623f9fa9673",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-5921 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "34588051-e5ed-48d4-8b72-1011e8c10ffe",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-3094 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "d2b44d95-8863-4cb0-aef8-991625913a9e",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-9765 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "e557744a-a890-4c22-a8ef-72a3662c58d6",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-3044 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "e60d36af-63b1-4509-801c-da847adbd1e7",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-7422 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "da2ac40f-6a28-4372-bfa6-6400ecb54bfb",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-6438 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "9cf4b5e5-5477-4eb3-9c87-feca4f343aa9",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-6636 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "247bb513-941c-4d16-b86f-4e43b3bf3b5b",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-9111 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "d2c79deb-e903-437f-b89e-bd24f9c7c9a0",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-2216 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "0cd06b8f-4661-4657-803e-0be0cc0bc083",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-8635 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "b5128e46-1f82-47ff-accd-cb924b4ea08e",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-5994 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "5ae16623-a996-472a-b272-976781c0943d",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-7537 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "79a25877-14c6-454f-b2df-6ebd979d8416",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-7600 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "62729bd7-915d-4f0b-92f5-e0fd38681d75",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-3110 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "f474cef6-fdd1-43c4-b374-e41aecb81b1b",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-9275 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "0a733c3e-addb-41c8-853d-270ede5895ce",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-4036 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "d893de62-0a37-4ce8-9fa0-54e7da6e3dd7",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-8969 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "038a7622-54d2-4769-b422-d374ad22f63e",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-2725 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "c691d5e9-3573-49c2-915c-db191db36aba",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource crypto-miner-pod-5678 created during an anomalous burst of activity.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  },
+  {
+    "log_id": "c90b2152-585f-48ea-ab1d-00e45f0e3e91",
+    "timestamp": "2026-06-21T04:21:41.939523",
+    "principal": "service-account-744",
+    "namespace_account": "namespace-10",
+    "signal_type": "DataExfiltration",
+    "severity": 0.95,
+    "justification": "Massive data transfer (5000000000.0 bytes) via PutObject to s3://rogue-exfil-bucket-999.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-c9cbbb"
+  }
+]

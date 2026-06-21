@@ -1,0 +1,65 @@
+[
+  {
+    "log_id": "e934bad6-f104-4376-a2c1-9f9ed43835f0",
+    "timestamp": "2026-06-21T04:21:19.455274",
+    "principal": "service-account-2",
+    "namespace_account": "namespace-89",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-2106 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "6882a8cd-2c78-410d-add1-cd1594c73e9f",
+    "timestamp": "2026-06-21T03:59:38.960574",
+    "principal": "service-account-2",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 209.55.154.155 for service-account-2."
+  },
+  {
+    "log_id": "d159540b-b47a-4d6f-889a-89b623aed5ef",
+    "timestamp": "2026-06-21T04:00:55.249936",
+    "principal": "service-account-2",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 187.215.236.186 for service-account-2."
+  },
+  {
+    "log_id": "91960869-fad6-4ed1-9ce5-97f7bb6d16e9",
+    "timestamp": "2026-06-21T04:13:41.599388",
+    "principal": "service-account-2",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 192.238.61.17 for service-account-2."
+  },
+  {
+    "log_id": "9622aa58-b3fd-44a4-869a-d947b2cde871",
+    "timestamp": "2026-06-21T04:14:09.825402",
+    "principal": "service-account-2",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 106.163.247.78 for service-account-2."
+  },
+  {
+    "log_id": "6ecc3255-511f-49c5-b682-869d9f5fe10c",
+    "timestamp": "2026-06-21T04:12:56.196520",
+    "principal": "service-account-2",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 54.42.100.99 for service-account-2."
+  },
+  {
+    "log_id": "a89eedf5-07bb-45c6-9381-9c9a7674cc7d",
+    "timestamp": "2026-06-21T04:11:53.887649",
+    "principal": "service-account-2",
+    "namespace_account": "namespace-94",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-370 created during an anomalous burst of activity."
+  }
+]

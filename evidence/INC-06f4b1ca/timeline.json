@@ -1,0 +1,57 @@
+[
+  {
+    "log_id": "ebe936f8-1cf1-43b3-828e-d0339c79ad0e",
+    "timestamp": "2026-06-21T04:15:16.535739",
+    "principal": "service-account-80",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 26.56.197.105 for service-account-80."
+  },
+  {
+    "log_id": "f8057184-3b25-4102-a8d3-83b647843967",
+    "timestamp": "2026-06-21T04:18:55.949308",
+    "principal": "service-account-80",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 246.203.7.217 for service-account-80."
+  },
+  {
+    "log_id": "084cd9f2-18d6-43c7-90e9-e6ec24a4190f",
+    "timestamp": "2026-06-21T04:26:08.414091",
+    "principal": "service-account-80",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 51.98.77.20 for service-account-80."
+  },
+  {
+    "log_id": "4f221233-579d-4141-8df2-c7c6f16b056d",
+    "timestamp": "2026-06-21T04:36:28.150190",
+    "principal": "service-account-80",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 30.154.138.77 for service-account-80."
+  },
+  {
+    "log_id": "3d952132-8f6f-4aea-b002-98ffc70296b1",
+    "timestamp": "2026-06-21T04:32:39.964370",
+    "principal": "service-account-80",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 143.152.84.34 for service-account-80."
+  },
+  {
+    "log_id": "9ac70e41-eea6-4f2a-a31f-55fd9f11a329",
+    "timestamp": "2026-06-21T04:35:17.154638",
+    "principal": "service-account-80",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 117.111.214.70 for service-account-80.",
+    "scenario_id": NaN
+  }
+]

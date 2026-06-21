@@ -1,0 +1,12 @@
+[
+  {
+    "log_id": "02eee479-cb1c-4400-8769-1cf88e02ad57",
+    "timestamp": "2026-06-21T05:02:29.598454",
+    "principal": "service-account-539",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 185.15.2.2 for service-account-539.",
+    "scenario_id": "SCENARIO-CREDENTIAL_ABUSE-347ade"
+  }
+]

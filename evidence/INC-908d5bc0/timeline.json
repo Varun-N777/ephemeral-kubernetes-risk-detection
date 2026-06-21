@@ -1,0 +1,56 @@
+[
+  {
+    "log_id": "893389bd-8a0d-45fa-8f87-263438a565d2",
+    "timestamp": "2026-06-21T03:58:33.513552",
+    "principal": "service-account-30",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 15.205.95.157 for service-account-30."
+  },
+  {
+    "log_id": "adf279c7-e9aa-4ba5-a8e6-0726bd710707",
+    "timestamp": "2026-06-21T03:59:47.505716",
+    "principal": "service-account-30",
+    "namespace_account": "namespace-60",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-2651 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "b5d7421e-cd1d-41b8-894e-54707a751404",
+    "timestamp": "2026-06-21T04:17:55.813166",
+    "principal": "service-account-30",
+    "namespace_account": "namespace-84",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-174 created without a managing controller."
+  },
+  {
+    "log_id": "6deee8a2-e026-4722-8980-1aa663ae37ba",
+    "timestamp": "2026-06-21T04:18:04.530136",
+    "principal": "service-account-30",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 57.7.244.132 for service-account-30."
+  },
+  {
+    "log_id": "8f15bb55-c243-48bf-9930-ccddb3677cc0",
+    "timestamp": "2026-06-21T04:24:00.299830",
+    "principal": "service-account-30",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 63.248.242.30 for service-account-30."
+  },
+  {
+    "log_id": "6bf16bce-00b2-4305-aec4-0a6abed0c45b",
+    "timestamp": "2026-06-21T04:16:08.326790",
+    "principal": "service-account-30",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 253.47.135.244 for service-account-30."
+  }
+]

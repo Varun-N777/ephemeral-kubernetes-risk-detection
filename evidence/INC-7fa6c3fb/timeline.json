@@ -1,0 +1,52 @@
+[
+  {
+    "log_id": "c361685a-30bc-4bf0-9ed1-f5901c685e45",
+    "timestamp": "2026-06-21T04:11:01.093159",
+    "principal": "service-account-51",
+    "namespace_account": "namespace-53",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-4502 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  },
+  {
+    "log_id": "1fcc2817-9671-41b7-9ccf-b9a41fa26a8c",
+    "timestamp": "2026-06-21T04:06:34.950342",
+    "principal": "service-account-5",
+    "namespace_account": "namespace-53",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-645 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  },
+  {
+    "log_id": "7bd7e58c-cf11-448c-969a-3cd08f6ec148",
+    "timestamp": "2026-06-21T04:04:06.718072",
+    "principal": "service-account-5",
+    "namespace_account": "namespace-39",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-3845 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  },
+  {
+    "log_id": "957d46cb-c315-4f33-a894-b495f3c586ab",
+    "timestamp": "2026-06-21T04:21:38.423072",
+    "principal": "service-account-51",
+    "namespace_account": "namespace-24",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-2498 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  },
+  {
+    "log_id": "42114fe1-29a6-4952-bed1-e6f1c6279e54",
+    "timestamp": "2026-06-21T03:58:48.736181",
+    "principal": "service-account-5",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 84.152.200.174 for service-account-5.",
+    "scenario_id": NaN
+  }
+]

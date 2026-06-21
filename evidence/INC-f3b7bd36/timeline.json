@@ -1,0 +1,32 @@
+[
+  {
+    "log_id": "d2bdc725-b439-4b0c-9fd1-f0de8e529e52",
+    "timestamp": "2026-06-21T05:08:42.965491",
+    "principal": "service-account-561",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 185.15.2.2 for service-account-561.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-d09f6f"
+  },
+  {
+    "log_id": "9b123149-a563-44cd-bca2-62c8f142b612",
+    "timestamp": "2026-06-21T05:08:42.965491",
+    "principal": "service-account-561",
+    "namespace_account": "namespace-15",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod privileged-shell-pod created without a managing controller.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-d09f6f"
+  },
+  {
+    "log_id": "e4b54ea8-e35b-4f27-92cb-b2788e0c0ff9",
+    "timestamp": "2026-06-21T05:08:42.965491",
+    "principal": "service-account-561",
+    "namespace_account": "namespace-15",
+    "signal_type": "DataExfiltration",
+    "severity": 0.95,
+    "justification": "Massive data transfer (5000000000.0 bytes) via PutObject to s3://rogue-exfil-bucket-999.",
+    "scenario_id": "SCENARIO-CRYPTO_MINING_BURST-d09f6f"
+  }
+]

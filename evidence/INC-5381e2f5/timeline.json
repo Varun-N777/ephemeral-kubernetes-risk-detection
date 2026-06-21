@@ -1,0 +1,22 @@
+[
+  {
+    "log_id": "1b4396fb-ec8b-4774-94bc-8b3aec63de5b",
+    "timestamp": "2026-06-21T04:33:33.018291",
+    "principal": "service-account-98",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 157.98.214.114 for service-account-98.",
+    "scenario_id": NaN
+  },
+  {
+    "log_id": "c7bd16fe-6d11-4502-b982-5b80062327df",
+    "timestamp": "2026-06-21T04:24:13.018831",
+    "principal": "service-account-98",
+    "namespace_account": "namespace-84",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-1688 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  }
+]

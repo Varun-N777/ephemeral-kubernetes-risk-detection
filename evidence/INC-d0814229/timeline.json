@@ -1,0 +1,20 @@
+[
+  {
+    "log_id": "29aad7d1-9f12-4366-ad06-cb00330acbb5",
+    "timestamp": "2026-06-21T05:02:54.888847",
+    "principal": "service-account-46",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 89.240.185.209 for service-account-46."
+  },
+  {
+    "log_id": "5354c76f-ec57-4c3c-b286-f833697400b2",
+    "timestamp": "2026-06-21T05:01:31.727569",
+    "principal": "service-account-46",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 193.165.5.66 for service-account-46."
+  }
+]

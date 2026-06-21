@@ -1,0 +1,18 @@
+{
+  "incident_id": "INC-cca60e3a",
+  "status": "OPEN",
+  "severity": "HIGH",
+  "risk_score": 84.0,
+  "created_at": "2026-06-21T05:04:22.998013",
+  "updated_at": "2026-06-21T05:04:22.998013",
+  "principals": [
+    "service-account-58"
+  ],
+  "namespaces": [
+    "namespace-27"
+  ],
+  "signal_types": [
+    "AnomalousBurst"
+  ],
+  "ttl": 0
+}

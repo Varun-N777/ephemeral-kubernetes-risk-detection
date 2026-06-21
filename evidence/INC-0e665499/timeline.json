@@ -1,0 +1,56 @@
+[
+  {
+    "log_id": "546b6200-fb08-4288-a229-47d8006ab55e",
+    "timestamp": "2026-06-21T03:59:15.267293",
+    "principal": "service-account-34",
+    "namespace_account": "namespace-28",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-9147 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "2b1974e1-bd41-4617-bb5f-11fb9b434a05",
+    "timestamp": "2026-06-21T04:17:39.935554",
+    "principal": "service-account-34",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 110.67.117.193 for service-account-34."
+  },
+  {
+    "log_id": "4c0c95b6-6033-4fbe-b3ec-2d2307811439",
+    "timestamp": "2026-06-21T04:19:02.655546",
+    "principal": "service-account-34",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 136.160.114.66 for service-account-34."
+  },
+  {
+    "log_id": "c7e15e94-b365-4763-aa76-7de13f1c011b",
+    "timestamp": "2026-06-21T04:21:56.870999",
+    "principal": "service-account-34",
+    "namespace_account": "namespace-65",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-637 created without a managing controller."
+  },
+  {
+    "log_id": "1d4bda65-5bf5-423e-a731-dbab89622cc7",
+    "timestamp": "2026-06-21T04:22:28.002238",
+    "principal": "service-account-34",
+    "namespace_account": "namespace-59",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-689 created without a managing controller."
+  },
+  {
+    "log_id": "1cb0a5bf-19d7-416c-82e1-8edf9a5a01d5",
+    "timestamp": "2026-06-21T04:01:18.863923",
+    "principal": "service-account-34",
+    "namespace_account": "namespace-77",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-9581 created during an anomalous burst of activity."
+  }
+]

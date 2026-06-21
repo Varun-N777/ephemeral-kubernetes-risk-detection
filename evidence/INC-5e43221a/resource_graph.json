@@ -1,0 +1,45 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "principal",
+      "id": "service-account-32"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-14"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-17"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-36"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-65"
+    }
+  ],
+  "links": [
+    {
+      "source": "service-account-32",
+      "target": "service-account-14"
+    },
+    {
+      "source": "service-account-32",
+      "target": "namespace-17"
+    },
+    {
+      "source": "service-account-32",
+      "target": "namespace-36"
+    },
+    {
+      "source": "service-account-32",
+      "target": "namespace-65"
+    }
+  ]
+}

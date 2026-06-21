@@ -1,0 +1,26 @@
+{
+  "incident_id": "INC-d4f63cbf",
+  "status": "OPEN",
+  "severity": "CRITICAL",
+  "risk_score": 100.0,
+  "created_at": "2026-06-21T03:58:59.270323",
+  "updated_at": "2026-06-21T04:30:57.620465",
+  "principals": [
+    "service-account-49",
+    "service-account-87",
+    "service-account-92",
+    "service-account-43"
+  ],
+  "namespaces": [
+    "namespace-90",
+    "namespace-10",
+    "namespace-19",
+    "namespace-33"
+  ],
+  "signal_types": [
+    "AnomalousIdentitySession",
+    "AnomalousBurst",
+    "PrivilegedPodNoController"
+  ],
+  "ttl": 0
+}

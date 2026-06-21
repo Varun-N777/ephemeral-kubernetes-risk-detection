@@ -1,0 +1,38 @@
+[
+  {
+    "log_id": "b109d2f8-4a99-47b7-ac95-a91e7123f958",
+    "timestamp": "2026-06-21T03:59:58.815854",
+    "principal": "service-account-4",
+    "namespace_account": "namespace-16",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-942 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "ecf47496-4703-4b56-9a24-18396279d105",
+    "timestamp": "2026-06-21T04:10:43.474301",
+    "principal": "service-account-4",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 143.147.21.157 for service-account-4."
+  },
+  {
+    "log_id": "ac3a8000-8a83-40fc-8ec6-1975bf0470f9",
+    "timestamp": "2026-06-21T04:11:38.118956",
+    "principal": "service-account-4",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 72.114.233.151 for service-account-4."
+  },
+  {
+    "log_id": "9653448f-98f7-4497-b6d1-dc1acc578388",
+    "timestamp": "2026-06-21T04:14:32.365055",
+    "principal": "service-account-4",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 207.227.77.77 for service-account-4."
+  }
+]

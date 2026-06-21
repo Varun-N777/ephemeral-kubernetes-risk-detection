@@ -1,0 +1,21 @@
+[
+  {
+    "log_id": "85c8122e-1342-4a97-97a8-fe08238fe853",
+    "timestamp": "2026-06-21T04:11:20.965463",
+    "principal": "service-account-7",
+    "namespace_account": "namespace-28",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-9103 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "ccd0ebd2-b7da-42f2-bc39-21eb825ce650",
+    "timestamp": "2026-06-21T03:54:51.286691",
+    "principal": "service-account-7",
+    "namespace_account": "namespace-53",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-645 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "principal",
+      "id": "service-account-83"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-35"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-57"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-5"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-91"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-94"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-59"
+    },
+    {
+      "type": "principal",
+      "id": "service-account-70"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-43"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-32"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-86"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-31"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-48"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-20"
+    },
+    {
+      "type": "namespace",
+      "id": "namespace-34"
+    }
+  ],
+  "links": [
+    {
+      "source": "service-account-83",
+      "target": "service-account-35"
+    },
+    {
+      "source": "service-account-83",
+      "target": "service-account-57"
+    },
+    {
+      "source": "service-account-83",
+      "target": "service-account-5"
+    },
+    {
+      "source": "service-account-83",
+      "target": "service-account-91"
+    },
+    {
+      "source": "service-account-83",
+      "target": "service-account-94"
+    },
+    {
+      "source": "service-account-83",
+      "target": "service-account-59"
+    },
+    {
+      "source": "service-account-83",
+      "target": "service-account-70"
+    },
+    {
+      "source": "service-account-83",
+      "target": "namespace-43"
+    },
+    {
+      "source": "service-account-83",
+      "target": "namespace-32"
+    },
+    {
+      "source": "service-account-83",
+      "target": "namespace-86"
+    },
+    {
+      "source": "service-account-83",
+      "target": "namespace-31"
+    },
+    {
+      "source": "service-account-83",
+      "target": "namespace-48"
+    },
+    {
+      "source": "service-account-83",
+      "target": "namespace-20"
+    },
+    {
+      "source": "service-account-59",
+      "target": "namespace-34"
+    }
+  ]
+}

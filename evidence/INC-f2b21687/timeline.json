@@ -1,0 +1,11 @@
+[
+  {
+    "log_id": "9ea0833b-e12a-40ca-9736-12bc14211c69",
+    "timestamp": "2026-06-21T05:00:20.473995",
+    "principal": "service-account-59",
+    "namespace_account": "namespace-45",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-473 created during an anomalous burst of activity."
+  }
+]

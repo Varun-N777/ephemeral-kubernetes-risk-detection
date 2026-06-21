@@ -1,0 +1,56 @@
+[
+  {
+    "log_id": "d7be09a5-f8da-4c28-8e7a-a72c4c4c2f22",
+    "timestamp": "2026-06-21T04:06:37.343252",
+    "principal": "service-account-25",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 122.169.154.177 for service-account-25."
+  },
+  {
+    "log_id": "4dd66089-2e61-4ba8-8f90-68477bea0dfc",
+    "timestamp": "2026-06-21T04:12:11.387769",
+    "principal": "service-account-25",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 40.122.122.89 for service-account-25."
+  },
+  {
+    "log_id": "866199cc-3670-4d6e-9ca0-0d61851e9c14",
+    "timestamp": "2026-06-21T04:12:18.279067",
+    "principal": "service-account-25",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 249.201.190.230 for service-account-25."
+  },
+  {
+    "log_id": "7ee635b3-cca2-453a-b696-439f24011723",
+    "timestamp": "2026-06-21T04:27:23.865161",
+    "principal": "service-account-25",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 82.6.199.174 for service-account-25."
+  },
+  {
+    "log_id": "5a03c834-a8ea-4c4c-b21d-5c4b6acbca59",
+    "timestamp": "2026-06-21T03:59:55.288447",
+    "principal": "service-account-25",
+    "namespace_account": "namespace-5",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-8770 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "0acd3baa-de41-4772-85a5-59ce48a98a8c",
+    "timestamp": "2026-06-21T04:16:07.926198",
+    "principal": "service-account-16",
+    "namespace_account": "namespace-5",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-2917 created during an anomalous burst of activity."
+  }
+]

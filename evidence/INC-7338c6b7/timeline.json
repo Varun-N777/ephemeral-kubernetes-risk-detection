@@ -1,0 +1,29 @@
+[
+  {
+    "log_id": "f8b4e6dd-cd7b-4854-98c2-48719c774998",
+    "timestamp": "2026-06-21T03:59:18.861448",
+    "principal": "service-account-84",
+    "namespace_account": "namespace-61",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-4876 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "863a5650-9d3d-4f74-a4f4-660fb6d876d3",
+    "timestamp": "2026-06-21T03:59:47.627878",
+    "principal": "service-account-84",
+    "namespace_account": "namespace-44",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-5957 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "e8fd9a81-6c37-4b63-a6fe-cace3be72b31",
+    "timestamp": "2026-06-21T04:15:07.230062",
+    "principal": "service-account-4",
+    "namespace_account": "namespace-61",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-789 created without a managing controller."
+  }
+]

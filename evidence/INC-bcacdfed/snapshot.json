@@ -1,0 +1,16 @@
+{
+  "incident_id": "INC-bcacdfed",
+  "status": "OPEN",
+  "severity": "HIGH",
+  "risk_score": 78.8,
+  "created_at": "2026-06-21T05:01:19.244261",
+  "updated_at": "2026-06-21T05:01:19.244261",
+  "principals": [
+    "service-account-32"
+  ],
+  "namespaces": [],
+  "signal_types": [
+    "AnomalousIdentitySession"
+  ],
+  "ttl": 0
+}

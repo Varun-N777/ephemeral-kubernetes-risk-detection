@@ -1,0 +1,20 @@
+[
+  {
+    "log_id": "2df5abda-878a-4a1c-89e6-e2ce228e6dbd",
+    "timestamp": "2026-06-21T04:58:04.891125",
+    "principal": "service-account-80",
+    "namespace_account": "namespace-42",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-7720 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "b4ea41d8-debe-45e5-a441-b31b1da1e3a6",
+    "timestamp": "2026-06-21T04:46:37.236824",
+    "principal": "service-account-80",
+    "namespace_account": "namespace-35",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-7544 created during an anomalous burst of activity."
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "incident_id": "INC-f3b7bd36",
+  "status": "OPEN",
+  "severity": "CRITICAL",
+  "risk_score": 100.0,
+  "created_at": "2026-06-21T05:08:42.965491",
+  "updated_at": "2026-06-21T05:08:42.965491",
+  "principals": [
+    "service-account-561"
+  ],
+  "namespaces": [
+    "namespace-15"
+  ],
+  "signal_types": [
+    "AnomalousIdentitySession",
+    "DataExfiltration",
+    "PrivilegedPodNoController"
+  ],
+  "ttl": 0
+}

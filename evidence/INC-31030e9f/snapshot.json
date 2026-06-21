@@ -1,0 +1,16 @@
+{
+  "incident_id": "INC-31030e9f",
+  "status": "OPEN",
+  "severity": "HIGH",
+  "risk_score": 78.8,
+  "created_at": "2026-06-21T05:05:24.929556",
+  "updated_at": "2026-06-21T05:05:24.929556",
+  "principals": [
+    "service-account-27"
+  ],
+  "namespaces": [],
+  "signal_types": [
+    "AnomalousIdentitySession"
+  ],
+  "ttl": 0
+}

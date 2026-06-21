@@ -1,0 +1,18 @@
+{
+  "incident_id": "INC-45a52e3f",
+  "status": "OPEN",
+  "severity": "HIGH",
+  "risk_score": 84.0,
+  "created_at": "2026-06-21T04:15:51.767127",
+  "updated_at": "2026-06-21T04:15:51.767127",
+  "principals": [
+    "service-account-77"
+  ],
+  "namespaces": [
+    "namespace-83"
+  ],
+  "signal_types": [
+    "AnomalousBurst"
+  ],
+  "ttl": 0
+}

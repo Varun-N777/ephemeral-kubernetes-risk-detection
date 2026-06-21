@@ -1,0 +1,16 @@
+{
+  "incident_id": "INC-feffdf11",
+  "status": "OPEN",
+  "severity": "HIGH",
+  "risk_score": 78.8,
+  "created_at": "2026-06-21T04:17:58.124275",
+  "updated_at": "2026-06-21T04:17:58.124275",
+  "principals": [
+    "service-account-81"
+  ],
+  "namespaces": [],
+  "signal_types": [
+    "AnomalousIdentitySession"
+  ],
+  "ttl": 0
+}

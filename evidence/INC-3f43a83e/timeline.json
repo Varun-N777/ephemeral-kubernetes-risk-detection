@@ -1,0 +1,74 @@
+[
+  {
+    "log_id": "5a501766-089f-4bff-a622-031965a88c5c",
+    "timestamp": "2026-06-21T03:59:17.189126",
+    "principal": "service-account-76",
+    "namespace_account": "namespace-33",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-6195 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "0f4e13b6-b7b0-406f-a90d-f35f71907dc9",
+    "timestamp": "2026-06-21T04:02:34.071502",
+    "principal": "service-account-76",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 77.28.206.215 for service-account-76."
+  },
+  {
+    "log_id": "984f0875-7552-4f9d-96c8-15443a0ea73e",
+    "timestamp": "2026-06-21T04:02:56.300745",
+    "principal": "service-account-76",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 179.232.251.244 for service-account-76."
+  },
+  {
+    "log_id": "d80a60ab-adae-4aff-98bd-73dc002ec38d",
+    "timestamp": "2026-06-21T04:13:48.762977",
+    "principal": "service-account-76",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 213.250.210.76 for service-account-76."
+  },
+  {
+    "log_id": "aa0e0c58-fb9b-4567-9cc3-76b9038f6c95",
+    "timestamp": "2026-06-21T04:15:36.824863",
+    "principal": "service-account-76",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 142.211.47.111 for service-account-76."
+  },
+  {
+    "log_id": "62b0c731-c3eb-4898-ac97-6b7824d18d75",
+    "timestamp": "2026-06-21T04:16:56.324921",
+    "principal": "service-account-76",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 147.220.194.80 for service-account-76."
+  },
+  {
+    "log_id": "4455f99f-5b68-4b9c-a6b1-17a46e7240ed",
+    "timestamp": "2026-06-21T04:22:02.320477",
+    "principal": "service-account-76",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 12.90.70.165 for service-account-76."
+  },
+  {
+    "log_id": "230e99c8-ad44-4ce6-89a4-64975747f861",
+    "timestamp": "2026-06-21T04:25:11.342545",
+    "principal": "service-account-76",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 204.173.96.65 for service-account-76."
+  }
+]

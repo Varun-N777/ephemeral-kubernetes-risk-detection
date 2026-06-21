@@ -1,0 +1,12 @@
+[
+  {
+    "log_id": "40679bbd-353f-4a22-a2f2-664651a5c0d6",
+    "timestamp": "2026-06-21T04:37:32.492441",
+    "principal": "service-account-53",
+    "namespace_account": "namespace-45",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-634 created during an anomalous burst of activity.",
+    "scenario_id": NaN
+  }
+]

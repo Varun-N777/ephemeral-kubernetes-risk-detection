@@ -1,0 +1,29 @@
+[
+  {
+    "log_id": "224a71a4-a471-4d50-a9f5-c53e216fc23d",
+    "timestamp": "2026-06-21T04:01:58.916921",
+    "principal": "service-account-24",
+    "namespace_account": "namespace-36",
+    "signal_type": "PrivilegedPodNoController",
+    "severity": 0.9,
+    "justification": "Privileged pod crypto-miner-775 created without a managing controller."
+  },
+  {
+    "log_id": "3e9c4b39-9eac-440b-8b3f-248b9bebe5a7",
+    "timestamp": "2026-06-21T04:10:07.063433",
+    "principal": "service-account-24",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 217.36.111.47 for service-account-24."
+  },
+  {
+    "log_id": "c09f85e7-5c3d-46bc-9ede-32747cb1c083",
+    "timestamp": "2026-06-21T04:13:46.116786",
+    "principal": "service-account-24",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 59.83.128.127 for service-account-24."
+  }
+]

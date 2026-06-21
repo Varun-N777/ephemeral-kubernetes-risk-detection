@@ -1,0 +1,29 @@
+[
+  {
+    "log_id": "01188098-8019-4343-9c1c-d0f2d8630bd7",
+    "timestamp": "2026-06-21T04:11:38.561569",
+    "principal": "service-account-85",
+    "namespace_account": "namespace-30",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource ci-pipeline-2965 created during an anomalous burst of activity."
+  },
+  {
+    "log_id": "ff0188d8-0306-423d-be01-39caa84ce3d5",
+    "timestamp": "2026-06-21T04:09:43.505845",
+    "principal": "service-account-85",
+    "namespace_account": NaN,
+    "signal_type": "AnomalousIdentitySession",
+    "severity": 0.75,
+    "justification": "Console login without MFA from 77.3.41.7 for service-account-85."
+  },
+  {
+    "log_id": "3ea81931-d24e-45c6-aa5a-495fc13bf99a",
+    "timestamp": "2026-06-21T04:02:47.265651",
+    "principal": "service-account-85",
+    "namespace_account": "namespace-66",
+    "signal_type": "AnomalousBurst",
+    "severity": 0.8,
+    "justification": "Resource tmp-job-211 created during an anomalous burst of activity."
+  }
+]
